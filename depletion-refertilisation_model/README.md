@@ -1,0 +1,54 @@
+# Nd-Hf isotope modelling
+
+## Contents
+- `refertilised-lithosphere.ipynb`: Jupyter notebook containing the main code, including simple plots for visualisation
+- `parameters.py`: parameters and functions called by the Jupyter notebook
+- `input_compositions.csv`: table of mantle and melt trace element compositions, as well as partition coefficients
+- `Stracke2022gc_OIB`: ocean island basalt compilation from Stracke et al. (2022), compiled from GEOROC. Data only used for comparison in plots.
+
+## Prerequisites
+
+- Python3
+- numpy
+- pandas
+- scipy
+- matplotlib
+
+
+## Workflow
+
+1. calculate trace element budget and isotopic composition of depleted continental mantle lithosphere (LM): melt depleted mantle by melt fraction, F, at time, t_LM
+2. refertilise LM by mixing & reaction with a small-fraction peridotite melt (variables time, t_mix; melt composition, C; mixing proportion, X; and degree of equilibration)
+3. form basalts by melting of refertilised LM; calculate isotope composition after radiogenic ingrowth over time
+
+
+
+## References
+
+Bouvier, A., Vervoort, J. D., & Patchett, P. J. (2008). The Lu–Hf and Sm–Nd isotopic composition of CHUR: Constraints from unequilibrated chondrites and implications for the bulk composition of terrestrial planets. Earth and Planetary Science Letters, 273(1–2), 48–57. https://doi.org/10.1016/j.epsl.2008.06.010  
+
+DePaolo, D. J. (1981). Trace element and isotopic effects of combined wallrock assimilation and fractional crystallization. Earth and Planetary Science Letters, 53(2), 189–202. https://doi.org/10.1016/0012-821x(81)90153-9 
+
+Gale, A., Dalton, C. A., Langmuir, C. H., Su, Y., & Schilling, J. (2013). The mean composition of ocean ridge basalts. Geochemistry, Geophysics, Geosystems, 14(3), 489–518. https://doi.org/10.1029/2012gc004334 
+
+Hans, U., Kleine, T., & Bourdon, B. (2013). Rb–Sr chronology of volatile depletion in differentiated protoplanets: BABI, ADOR and ALL revisited. Earth and Planetary Science Letters, 374, 204–214. https://doi.org/10.1016/j.epsl.2013.05.029 
+
+Kelemen, P. B., Dick, H. J. B., & Quick, J. E. (1992). Formation of harzburgite by pervasive melt/rock reaction in the upper mantle. Nature, 358(6388), 635–641. https://doi.org/10.1038/358635a0 
+
+Klöcking, M., Hoggard, M. J., Rodríguez Tribaldos, V., Richards, F. D., Guimarães, A. R., Maclennan, J., & White, N. J. (2020). A tale of two domes: Neogene to recent volcanism and dynamic uplift of northeast Brazil and southwest Africa. Earth and Planetary Science Letters, 547, 116464. https://doi.org/10.1016/j.epsl.2020.116464 
+
+Maltese, A., & Mezger, K. (2020). The Pb isotope evolution of Bulk Silicate Earth: Constraints from its accretion and early differentiation history. Geochimica et Cosmochimica Acta, 271, 179–193. https://doi.org/10.1016/j.gca.2019.12.021 
+
+McDonough, W. F., & Sun, S. -s. (1995). The composition of the Earth. Chemical Geology, 120(3–4), 223–253. https://doi.org/10.1016/0009-2541(94)00140-4 
+
+Sanfilippo, A., Stracke, A., Genske, F., Scarani, S., Cuffaro, M., Basch, V., Borghini, G., Brunelli, D., Ferrando, C., Peyve, A. A., & Ligi, M. (2024). Upwelling of melt-depleted mantle under Iceland. Nature Geoscience, 17(10), 1046–1052. https://doi.org/10.1038/s41561-024-01532-z 
+
+Stracke, A., Snow, J. E., Hellebrand, E., von der Handt, A., Bourdon, B., Birbaum, K., & Günther, D. (2011). Abyssal peridotite Hf isotopes identify extreme mantle depletion. Earth and Planetary Science Letters, 308(3–4), 359–368. https://doi.org/10.1016/j.epsl.2011.06.012 
+
+Stracke, A., Willig, M., Genske, F., Béguelin, P., & Todd, E. (2022). Chemical Geodynamics Insights From a Machine Learning Approach. Geochemistry, Geophysics, Geosystems, 23(10). https://doi.org/10.1029/2022gc010606 
+
+Stracke, Andreas, & Bourdon, B. (2009). The importance of melt extraction for tracing mantle heterogeneity. Geochimica et Cosmochimica Acta, 73(1), 218–238. https://doi.org/10.1016/j.gca.2008.10.015 
+
+Willig, M., Stracke, Andreas, Beier, C., & Salters, V. J. M. (2020). Constraints on mantle evolution from Ce-Nd-Hf isotope systematics. Geochimica et Cosmochimica Acta, 272, 36–53. https://doi.org/10.1016/j.gca.2019.12.029 
+
+
