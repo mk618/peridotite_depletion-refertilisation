@@ -1,7 +1,6 @@
-# Trace element and Nd-Sr-Hf-Pb isotope composition during peridotite depletion, refertilisation and re-melting
+# Trace element and Sr-Nd-Hf-Pb isotope composition during peridotite depletion, refertilisation and re-melting
 
 Authors: Marthe Klöcking and Andreas Stracke, University of Münster, Germany
-
 
 ## Contents
 - `depletion-refertilisation_model`: modelling of Nd-Hf isotope ratios during melt-depletion and subsequent refertilisation
