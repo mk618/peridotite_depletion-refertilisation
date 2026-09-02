@@ -18,8 +18,9 @@
 ## Workflow
 
 1. calculate trace element budget and isotopic composition of depleted continental mantle lithosphere (LM): melt depleted mantle by melt fraction, F, at time, t_LM
-2. refertilise LM by mixing & reaction with a small-fraction peridotite melt (variables time, t_mix; melt composition, C; mixing proportion, X; and degree of equilibration)
-3. form basalts by melting of refertilised LM; calculate isotope composition after radiogenic ingrowth over time
+2. refertilise LM by reaction/equilibration with a small-fraction peridotite melt (variables: time of refertilisation, t_ref; LM and melt compositions, C; and degree of equilibration, R)
+3. calculate isotope composition of refertilised LM after radiogenic ingrowth over time
+4. form basalts by mixing melts from the asthenosphere and from refertilised LM
 
 
 
@@ -37,6 +38,10 @@ Kelemen, P. B., Dick, H. J. B., & Quick, J. E. (1992). Formation of harzburgite 
 
 Klöcking, M., Hoggard, M. J., Rodríguez Tribaldos, V., Richards, F. D., Guimarães, A. R., Maclennan, J., & White, N. J. (2020). A tale of two domes: Neogene to recent volcanism and dynamic uplift of northeast Brazil and southwest Africa. Earth and Planetary Science Letters, 547, 116464. https://doi.org/10.1016/j.epsl.2020.116464 
 
+Lu, J., Griffin, W. L., Tilhac, R., Xiong, Q., Zheng, J., & O’Reilly, S. Y. (2018). Tracking Deep Lithospheric Events with Garnet-Websterite Xenoliths from Southeastern Australia. Journal of Petrology, 59(5), 901–930. https://doi.org/10.1093/petrology/egy049 
+
+Lu, J., Tilhac, R., Griffin, W. L., Zheng, J., Xiong, Q., Oliveira, B., & O’Reilly, S. Y. (2020). Lithospheric memory of subduction in mantle pyroxenite xenoliths from rift-related basalts. Earth and Planetary Science Letters, 544, 116365. https://doi.org/10.1016/j.epsl.2020.116365 
+
 Maltese, A., & Mezger, K. (2020). The Pb isotope evolution of Bulk Silicate Earth: Constraints from its accretion and early differentiation history. Geochimica et Cosmochimica Acta, 271, 179–193. https://doi.org/10.1016/j.gca.2019.12.021 
 
 McDonough, W. F., & Sun, S. -s. (1995). The composition of the Earth. Chemical Geology, 120(3–4), 223–253. https://doi.org/10.1016/0009-2541(94)00140-4 
@@ -48,6 +53,8 @@ Stracke, A., Snow, J. E., Hellebrand, E., von der Handt, A., Bourdon, B., Birbau
 Stracke, A., Willig, M., Genske, F., Béguelin, P., & Todd, E. (2022). Chemical Geodynamics Insights From a Machine Learning Approach. Geochemistry, Geophysics, Geosystems, 23(10). https://doi.org/10.1029/2022gc010606 
 
 Stracke, Andreas, & Bourdon, B. (2009). The importance of melt extraction for tracing mantle heterogeneity. Geochimica et Cosmochimica Acta, 73(1), 218–238. https://doi.org/10.1016/j.gca.2008.10.015 
+
+Tilhac, R., Begg, G. C., O’Reilly, S. Y., & Griffin, W. L. (2022). A global review of Hf-Nd isotopes: New perspectives on the chicken-and-egg problem of ancient mantle signatures. Chemical Geology, 609, 121039. https://doi.org/10.1016/j.chemgeo.2022.121039 
 
 Willig, M., Stracke, Andreas, Beier, C., & Salters, V. J. M. (2020). Constraints on mantle evolution from Ce-Nd-Hf isotope systematics. Geochimica et Cosmochimica Acta, 272, 36–53. https://doi.org/10.1016/j.gca.2019.12.029 
 

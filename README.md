@@ -1,4 +1,4 @@
-# Software and documentation for manuscript 'Re-melting continental roots'
+# Trace element and Nd-Sr-Hf-Pb isotope composition during peridotite depletion, refertilisation and re-melting
 
 Authors: Marthe Klöcking and Andreas Stracke, University of Münster, Germany
 
@@ -11,4 +11,4 @@ Authors: Marthe Klöcking and Andreas Stracke, University of Münster, Germany
 
 This repository contains supplementary code and documentation for:
 
-Klöcking, M., Stracke, A., Lanati, A. W., Shea, J. J., Genske, F., Böhnke, M., Liu, Z., Salters, V. (submitted). Re-melting continental roots. Submitted to Nature.
+Klöcking, M., Stracke, A., Lanati, A. W., Shea, J. J., Genske, F., Böhnke, M., Liu, Z., Salters, V. (in revision). Re-melting continental roots by edge-driven convection. In revision for Nature Geoscience.
