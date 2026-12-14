@@ -3,9 +3,9 @@
 Authors: Marthe Klöcking and Andreas Stracke, University of Münster, Germany
 
 Latest release also available on Zenodo: <br>
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22257023.svg)](https://zenodo.org/doi/10.5281/zenodo.22257023)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22257022.svg)](https://zenodo.org/doi/10.5281/zenodo.22257022)
 <br>
-Cite as: Klöcking, M., & Stracke, A. (2026). Trace element and Sr-Nd-Hf-Pb isotope composition during peridotite depletion, refertilisation and re-melting (Version v1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22257023
+Cite as: Klöcking, M., & Stracke, A. (2026). Trace element and Sr-Nd-Hf-Pb isotope composition during peridotite depletion, refertilisation and re-melting [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22257022
 
 
 ## Contents
