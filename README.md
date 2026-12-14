@@ -16,4 +16,4 @@ Cite as: Klöcking, M., & Stracke, A. (2026). Trace element and Sr-Nd-Hf-Pb isot
 
 This repository contains supplementary code and documentation for:
 
-Klöcking, M., Stracke, A., Lanati, A. W., Shea, J. J., Genske, F., Böhnke, M., Liu, Z., Salters, V. (in revision). Re-melting continental roots by edge-driven convection. In revision for Nature Geoscience.
+Klöcking, M., Stracke, A., Lanati, A. W., Shea, J. J., Genske, F., Böhnke, M., Liu, Z., Salters, V. (in revision). Re-melting of continental lithosphere by complex mantle flow. In revision for Nature Geoscience.

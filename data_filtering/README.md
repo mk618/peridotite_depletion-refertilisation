@@ -7,9 +7,15 @@
 - `GEOROC_all-settings_VOL_2025-09_Hf-ini_all.csv`: filtered dataset; output of `filter_georoc.py`
 - `GEOROC_refs_final.csv`: list of DOIs and full references for the data sources of the filtered dataset; output of `ref-finder_precomp-files.py`
 
-## Prerequisites
+## Prerequisites & System Requirements
 - python3
 - pandas
+
+This code was developed on macOS 15.6 using Python 3.13.5.
+
+### Run times
+- `filter_georoc.py`: ~2 seconds
+- `ref-finder_precomp-files.py`: ~1 second
 
 
 ## Step 1: Data filtering & cleaning
